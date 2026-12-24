@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>Glow by Zara — Makeup Studio, Karachi</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,800;1,600&family=Jost:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav><div class="wrap nav-in">
+  <a class="logo" href="#top">Glow <em>by Zara</em></a>
+  <div class="nav-links">
+    <a href="#services">Services</a><a href="#picker">Look Picker</a><a href="#gallery">Gallery</a><a href="#packages">Packages</a><a href="#faq">FAQ</a>
+  </div>
+  <a class="btn btn-grad" href="#booking" style="padding:10px 22px">Book Now</a>
+</div></nav>
+
+<header class="hero" id="top"><div class="wrap hero-grid">
+  <div>
+    <div class="eyebrow">Makeup Studio · Karachi</div>
+    <h1>Your day,<br>your <em>glow,</em><br>your moment.</h1>
+    <p class="lead">Bridal, mehndi, walima and party makeup by Zara — soft glam to full signature bridal, finished with hairstyling and draping so you walk in camera-ready.</p>
+    <div class="hero-cta">
+      <a class="btn btn-grad" href="#booking">Book Your Date</a>
+      <a class="btn btn-ghost" href="#picker">Try the Look Picker</a>
+    </div>
+    <div class="hero-points"><span>HD &amp; airbrush options</span><span>Hairstyling included in bridal</span><span>Home service in Karachi</span></div>
+  </div>
+  <div class="hero-img">
+    <span class="sparkle" style="top:26px;left:-8px">✦</span>
+    <span class="sparkle" style="top:120px;right:-6px;animation-delay:.8s">✦</span>
+    <img src="" data-pimg="0" alt="Bride in red and teal with gold jewellery and glamorous bridal makeup">
+    <div class="hero-badge"><b>Signature Bridal</b><span>Makeup + hair + draping, from PKR 35,000 (sample price)</span></div>
+  </div>
+</div></header>
+
+<div class="marquee" aria-hidden="true"><div>Bridal ✦ Mehndi ✦ Walima ✦ Party Glam ✦ HD Makeup ✦ Airbrush ✦ Hairstyling ✦ Draping ✦&nbsp;Bridal ✦ Mehndi ✦ Walima ✦ Party Glam ✦ HD Makeup ✦ Airbrush ✦ Hairstyling ✦ Draping ✦&nbsp;</div></div>
+
+<section id="services"><div class="wrap">
+  <div class="sec-head reveal"><div class="eyebrow">Services</div><h2>Every function, one artist</h2>
+  <p>Pick a single service or bundle your whole wedding week. All prices below are sample prices — final quote is confirmed on WhatsApp for your date and venue.</p></div>
+  <div class="grid" id="svcGrid"></div>
+  <p class="note">Sample prices shown for guidance. Travel within Karachi, early-morning slots and group bookings are quoted on WhatsApp.</p>
+</div></section>
+
+<section class="picker-sec" id="picker"><div class="wrap">
+  <div class="sec-head reveal"><div class="eyebrow" style="color:var(--gold2)">Look &amp; Shade Picker</div><h2>Tap a look, pick your shade</h2>
+  <p>Preview four signature looks, tap lipstick shades to see the colour mood change, and watch the sample price update live.</p></div>
+  <div class="picker">
+    <div class="preview reveal">
+      <img id="lookImg" alt="Selected makeup look preview">
+      <div class="tint" id="tint"></div>
+      <div class="preview-tag"><b id="lookName"></b><span id="lookDesc"></span></div>
+    </div>
+    <div class="reveal">
+      <h3>1 · Choose your look</h3>
+      <div class="look-btns" id="lookBtns"></div>
+      <h3>2 · Pick a lipstick shade</h3>
+      <div class="shades" id="shades"></div>
+      <p class="shade-name" id="shadeName"></p>
+      <div class="total-box">
+        <div><small>Sample price for this look</small><span class="amt" id="lookPrice"></span></div>
+        <button class="btn btn-grad" id="bookLook" type="button">Book This Look</button>
+      </div>
+    </div>
+  </div>
+</div></section>
+
+<section id="gallery"><div class="wrap">
+  <div class="sec-head reveal"><div class="eyebrow">Gallery</div><h2>Looks we love</h2>
+  <p>Filter by function and tap any picture to see it big.</p></div>
+  <div class="filters" id="filters"></div>
+  <div class="gal" id="gal"></div>
+</div></section>
+
+<section class="ba-sec"><div class="wrap ba-grid">
+  <div class="reveal">
+    <div class="eyebrow">Soft to Glam</div>
+    <h2 style="font-size:clamp(2rem,5vw,3rem);margin:10px 0">Drag the slider —<br>see the glow up</h2>
+    <p style="color:var(--muted)">Every look starts with skin prep, not heavy layers. We build colour slowly so the finish looks like skin in person and flawless on camera.</p>
+    <div class="steps">
+      <div class="step"><i>01</i><div><b>Skin prep &amp; base</b><p>Moisturise, prime and colour-correct for a base that lasts through tears, hugs and dancing.</p></div></div>
+      <div class="step"><i>02</i><div><b>Eyes &amp; colour</b><p>Shimmer, liner and lashes matched to your outfit — from soft walima pastels to mehndi brights.</p></div></div>
+      <div class="step"><i>03</i><div><b>Hair, draping &amp; setting</b><p>Hairstyling, dupatta or saree setting and a final set so nothing moves before your entry.</p></div></div>
+    </div>
+  </div>
+  <div class="ba reveal" id="ba">
+    <img src="" data-pimg="1" alt="Pink glam makeup look, after">
+    <div class="before-wrap" id="baWrap"><img class="before" id="baBefore" alt="" aria-hidden="true"></div>
+    <span class="ba-label" style="left:16px">Before</span>
+    <span class="ba-label" style="right:16px">After</span>
+    <div class="ba-line" id="baLine"></div>
+    <div class="ba-handle" id="baHandle">⇔</div>
+    <input type="range" id="baRange" min="0" max="100" value="50" aria-label="Before and after slider">
+  </div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+  <div class="sec-head reveal"><div class="eyebrow">Packages</div><h2>Wedding-week bundles</h2>
+  <p>Sample package prices — your final quote depends on dates, venue and how many people are getting ready.</p></div>
+  <div class="packs" id="packs"></div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+  <div class="sec-head reveal"><div class="eyebrow">The Kit</div><h2>Colour, brushes &amp; glow</h2>
+  <p>Shade-matched foundations, long-wear lipsticks and palettes for every skin tone and every outfit colour.</p></div>
+  <div class="kit reveal">
+    <img src="" data-pimg="2" alt="Rose gold makeup products and brushes arranged on silk" loading="lazy">
+    <img src="" data-pimg="3" alt="Lipstick shade swatches in reds and pinks" loading="lazy">
+    <img src="" data-pimg="4" alt="Colourful eyeshadow palette with brushes" loading="lazy">
+  </div>
+</div></section>
+
+<section class="book-sec" id="booking"><div class="wrap">
+  <div class="sec-head reveal"><div class="eyebrow" style="color:var(--gold2)">Booking</div><h2>Save your date</h2>
+  <p>Fill this in and it prepares a WhatsApp message for you — just press send. Bridal dates in wedding season fill fast, so earlier is better.</p></div>
+  <div class="book-grid">
+    <div class="reveal">
+      <div class="info-box"><b>Studio hours</b><span>Mon–Sat, 11:00 AM – 8:00 PM<br>Sunday by appointment for bridal bookings</span></div>
+      <div class="info-box"><b>Location</b><span>Glow by Zara Studio, Karachi<br>Home service available across Karachi — travel quoted by area</span></div>
+      <div class="info-box"><b>WhatsApp</b><span id="waDisplay"></span></div>
+    </div>
+    <form id="bookForm" class="reveal">
+      <div class="frow">
+        <label>Your name<input id="fName" required placeholder="e.g. Ayesha Khan" autocomplete="name"></label>
+        <label>Event date<input id="fDate" type="date" required></label>
+      </div>
+      <div class="frow">
+        <label>Service<select id="fService"></select></label>
+        <label>Venue area in Karachi<input id="fArea" placeholder="e.g. DHA, Clifton, Gulshan"></label>
+      </div>
+      <label>Anything we should know?<textarea id="fNotes" placeholder="Outfit colour, number of people, ready-by time…"></textarea></label>
+      <div class="form-btns">
+        <button type="submit" class="btn btn-grad">Send on WhatsApp</button>
+        <button type="button" class="btn btn-ghost" id="copyBtn">Copy Message</button>
+      </div>
+      <p class="form-msg" id="formMsg" role="status"></p>
+    </form>
+  </div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+  <div class="sec-head reveal"><div class="eyebrow">FAQ</div><h2>Before you book</h2></div>
+  <div class="faq reveal" id="faqList"></div>
+</div></section>
+
+<footer>
+  <a class="logo" href="#top">Glow <em>by Zara</em></a>
+  <p>Makeup studio in Karachi for bridal, mehndi, walima and party looks. Prices on this page are sample prices — confirm your final quote on WhatsApp.</p>
+  <p id="footWa"></p>
+</footer>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-label="Picture preview">
+  <button class="lb-close" id="lbClose" aria-label="Close">✕</button>
+  <img id="lbImg" alt="">
+  <div class="lb-cap" id="lbCap"></div>
+</div>
+
+
+<script src="images-1.js"></script>
+<script src="images-2.js"></script>
+<script src="images-3.js"></script>
+<script src="images-4.js"></script>
+<script src="images-5.js"></script>
+<script>document.querySelectorAll("[data-pimg]").forEach(function(e){e.src=window.__PIMGS[e.getAttribute("data-pimg")];});</script>
+<script src="app.js"></script>
+</body>
+</html>
